@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "MSP Org ID Linker",
+  "version": "1.0",
+  "description": "Makes the MSP Org ID field on Salesforce a clickable link to the Atakama MSP dashboard.",
+  "content_scripts": [
+    {
+      "matches": ["https://atakama.lightning.force.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://browser.atakama.com/internal/msps/detailed/*"
+      ],
+      "js": ["atakama-tenants.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
