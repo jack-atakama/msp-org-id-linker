@@ -8,8 +8,8 @@ transmit, or sell any personal data.
 ## What the extension does
 
 The extension runs a content script on Salesforce Lightning Account pages
-(atakama.lightning.force.com) to detect the "MSP Org ID" field and convert
-its value into a clickable link. When you follow that link, it opens the
+to detect the "MSP Org ID" field and convert its value into a clickable
+link. When you follow that link, it opens the
 corresponding MSP record on the Atakama Browser Security Platform
 (browser.atakama.com) and a second content script automatically switches
 the view to the Tenants tab.
